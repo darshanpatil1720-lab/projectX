@@ -1,0 +1,112 @@
+<!DOCTYPEhtml>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>projectX | Interactive Landing Page</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+        <header class="navbar" id="navbar">
+            <div class="logo-box">
+                <div class="logo-icon">X</div>
+                <div>
+                    <h1>projectX</h1>
+                    <p>Final Year Project SaaS</p>
+                </div>
+            </div> <button class="menu-btn" id="menuBtn">☰</button>
+            <nav class="nav-links" id="navLinks"> <a href="#home" class="nav-link active">Home</a> <a href="#features"
+                    class="nav-link">Features</a> <a href="#showcase" class="nav-link">Showcase</a> <a href="#contact"
+                    class="nav-link">Contact</a> <a href="#" class="nav-btn" id="loginBtn">Login</a> </nav>
+        </header>
+        <main>
+            <section class="hero-section" id="home">
+                <div class="hero-content"> <span class="tagline">MERN Stack SaaS Project</span>
+                    <h2>Manage Final Year Projects, Teams & Mentors in One Platform</h2>
+                    <p> projectX helps students create project teams, assign tasks, upload files, communicate with
+                        mentors, track progress, and complete final year projects in an organized way. </p>
+                    <div class="message-box" id="messageBox"> Click on Start Project to see JavaScript interaction.
+                    </div>
+                    <div class="hero-buttons"> <button class="primary-btn" id="startBtn">Start Project</button> <button
+                            class="secondary-btn" id="demoBtn">View Demo</button> </div>
+                </div>
+                <div class="hero-card">
+                    <h3>Project Progress</h3>
+                    <p>Interactive workspace preview</p>
+                    <div class="progress-box"> <span>Overall Completion</span>
+                        <h4 id="progressText">72%</h4>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                    </div>
+                    <div class="stats-grid">
+                        <div>
+                            <h5 id="taskCount">18</h5>
+                            <p>Tasks</p>
+                        </div>
+                        <div>
+                            <h5>06</h5>
+                            <p>Members</p>
+                        </div>
+                        <div>
+                            <h5>04</h5>
+                            <p>Reviews</p>
+                        </div>
+                        <div>
+                            <h5>120</h5>
+                            <p>Credits</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="cards-section" id="features">
+                <div class="section-title"> <span>Core Features</span>
+                    <h2>Click Any Feature Card</h2>
+                    <p>JavaScript will display selected feature information dynamically.</p>
+                </div>
+                <div class="cards-container" id="cardsContainer"></div>
+                <div class="feature-detail" id="featureDetail"> Select a feature card to view details here. </div>
+            </section>
+            <section class="showcase-section" id="showcase">
+                <div class="showcase-content"> <span>Project Showcase</span>
+                    <h2>Interactive Kanban Preview</h2>
+                    <p> Click any task card to mark it as completed. This is a small demo of interactive UI behavior
+                        before building the real task system later. </p>
+                </div>
+                <div class="kanban-board">
+                    <div class="kanban-column">
+                        <h3>Pending</h3>
+                        <div class="task-card">Create project report</div>
+                        <div class="task-card">Prepare UI wireframe</div>
+                    </div>
+                    <div class="kanban-column">
+                        <h3>In Progress</h3>
+                        <div class="task-card">Build login UI</div>
+                        <div class="task-card">Design dashboard cards</div>
+                    </div>
+                    <div class="kanban-column">
+                        <h3>Review</h3>
+                        <div class="task-card">Submit PPT draft</div>
+                        <div class="task-card">Mentor feedback pending</div>
+                    </div>
+                    <div class="kanban-column">
+                        <h3>Completed</h3>
+                        <div class="task-card">Project idea finalized</div>
+                        <div class="task-card">Team members added</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer" id="contact">
+            <div>
+                <h2>projectX</h2>
+                <p>A MERNStack SaaS platform for final year project collaboration.</p>
+            </div>
+            <p>©2026projectX.Allrightsreserved.</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+
+    </html>
